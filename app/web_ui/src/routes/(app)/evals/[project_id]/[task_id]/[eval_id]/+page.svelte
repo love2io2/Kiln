@@ -483,8 +483,8 @@
   subtitle={evaluator?.name}
   action_buttons={[
     {
-      label: "Evaluate Eval Quality",
-      href: `/evals/${project_id}/${task_id}/${eval_id}/TODO`,
+      label: "Compare Eval Configs",
+      href: `/evals/${project_id}/${task_id}/${eval_id}/eval_configs`,
     },
   ]}
 >
@@ -545,7 +545,12 @@
           {/each}
           <div class="flex items-center">Quality</div>
           <div class="flex items-center text-gray-500 overflow-x-hidden">
-            <a href="TODO" class="link"> Compare and optimize </a>
+            <a
+              href={`/evals/${project_id}/${task_id}/${eval_id}/eval_configs`}
+              class="link"
+            >
+              Compare and optimize
+            </a>
           </div>
         </div>
       </div>
